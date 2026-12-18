@@ -30,4 +30,4 @@ This is primarily a distribution repo. If you find a broken link or have a quest
 
 ---
 
-*Stability is not given. On Christmas Eve, it is shared.*
+*Stability is not given. It is shared.*
