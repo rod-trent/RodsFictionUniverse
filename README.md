@@ -25,7 +25,7 @@ For Christmas, the full book is available free as a PDF. You can also purchase i
 A complete picture story in the spirit of the classic Marvel and DC holiday editions. Harbor City on a quiet Christmas Eve.
 
 - **Buy it on Amazon** (supports the work and makes a good gift for anyone who loves picture stories):  
-  *[Amazon link will go here once the listing is live]*
+  [Amazon](https://link.amazon/B05gxxdH5)
 
 - **Or download it free**:  
   [NUCLEON_Christmas_Edition_Silent_Night_Steady_Light.pdf](./FreeStuff/NUCLEON_Christmas_Edition_Silent_Night_Steady_Light.pdf)
