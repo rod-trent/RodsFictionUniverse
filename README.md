@@ -18,7 +18,7 @@ For Christmas, the full book is available free as a PDF. You can also purchase i
   [Five Nights of Christmas (full PDF)](./FreeStuff/Five%20Nights%20of%20Christmas%206%20x%209%20inch%20(15.24%20x%2022.86%20cm)%20Full.pdf)
 
 - **Buy it on Amazon** (supports the writing and available as Kindle, paperback, and audiobook):  
-  *[Amazon link will go here once the listing is live]*
+  [Amazon](https://link.amazon/B00Ypv7aR)
 
 ### Nucleon: Christmas Special — Silent Night, Steady Light
 
